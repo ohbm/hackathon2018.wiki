@@ -1,4 +1,4 @@
-Starting from a small Twitter thread on using music & EEG together, a Brainhack project was born!
+![](http://www.choosemuse.com/wp-content/uploads/2014/10/muse_logo_noTag1.png)Starting from a small Twitter thread on using music & EEG together, a Brainhack project was born!
 
 We've got a very generous offer from Muse to loan us equipment for the OHBM Brainhack this year.
 
