@@ -1,6 +1,6 @@
-Starting from a small Twitter thread on using music & EEG together, a Brainhack project was born!
+# Starting from a small Twitter thread on using music & EEG together, a Brainhack project was born!
 
-We've got a very generous offer from Muse to loan us equipment for the OHBM Brainhack this year.
+**We've got a very generous offer from Muse to loan us equipment for the OHBM Brainhack this year.**
 
 One idea we've had was to use the Muse headset while OHBM folks are listening to live music. We can take in the live stream of signal from the Muse headsets and use them as part of some kind of projected interactive visualization.
 
