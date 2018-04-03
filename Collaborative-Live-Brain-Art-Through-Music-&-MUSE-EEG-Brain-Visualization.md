@@ -8,7 +8,7 @@ I'm imagining something like many people listening to the same live music, and t
 
 What do you think? Sounds fun? Let's brainstorm some more ideas!
 
-**
+**See the [twitter thread](https://twitter.com/AkiNikolaidis/status/979499453433475073) that started it here!
 
 
 ![](http://www.choosemuse.com/wp-content/uploads/2014/10/muse_logo_noTag1.png)
