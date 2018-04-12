@@ -19,6 +19,7 @@ This famously shows the scope of different neuroimaging techniques from 1980 to 
   * Annotate the visualisation, i.e. either have the papers pop up or make them clickable
 
 ### Nipype/Porcupine annotation and categorisation
+*Submitted by Tim van Mourik*
 I've written a visual programming interface to Nipype, [Porcupine](https://timvanmourik.github.io/Porcupine/). It is in part meant to make MRI analysis a lot easier for the novice user, but there is one big problem: Nipype nodes (or a)
 At the moment, all Nipype nodes are available, but they have the same untransparent names (e.g., `fsl.BET`) of the original function. It would be great if instead, the nodes could be organised by functionality instead. 
 * Primary goals:
