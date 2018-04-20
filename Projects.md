@@ -28,6 +28,8 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
   2. List the nodes in an 'order by category' panel in Porcupine. [Relevant to Porcupine]
 * Secondary goals:
   1. An annotation of this kind would be equally useful for the Nipype documentation. Some 'browse by category' functionality would be a welcome addition to the docs.
+* Stretch goals (or separate project):
+  1. Include snippets of text for some functions in order to automatically generate methods sections
 
 
 ### [Your project here!]
