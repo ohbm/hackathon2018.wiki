@@ -2,6 +2,19 @@
 Please submit your projects here!
 
 
+### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
+Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
+
+![](https://github.com/raamana/neuropredict/blob/master/docs/high_level_flow.png)
+
+Description: [check here](https://github.com/raamana/neuropredict/blob/master/README.rst)
+
+Code : [check here](https://github.com/raamana/neuropredict)
+
+Ideas for contribution : [check here](https://github.com/raamana/neuropredict/blob/master/CONTRIBUTING.md)
+
+Areas of interest: _deep learning_ and general machine learning (classification, cross-validation), biomarker accuracy, ROC analysis, significance testing, file formats, visualization, user experience and Python.
+
 ### Neuroimaging Through The Years
 *Submitted by Tim van Mourik*
 
@@ -31,6 +44,18 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
 * Stretch goals (or separate project):
   1. Include snippets of text for some functions in order to automatically generate methods sections
 
+
+### **VisualQC** : easy and comprehensive quality control of neuroimaging data
+
+Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
+
+Description: [check here](https://github.com/raamana/visualqc/blob/master/README.rst)
+
+Code : [check here](https://github.com/raamana/visualqc)
+
+Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/master/CONTRIBUTING_IDEAS_SUGGESTIONS.rst)
+
+Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), quality control, image processing (quality metrics), visualization, user experience and Python.
 
 ### Autism Connectome Analysis 
 *Submitted by Varun Kumar* 
