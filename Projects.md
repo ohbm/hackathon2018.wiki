@@ -44,6 +44,16 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
 * Stretch goals (or separate project):
   1. Include snippets of text for some functions in order to automatically generate methods sections
 
+### Augmented Reality Brains
+*Submitted by Tim van Mourik*
+
+A while ago I played with augemented reality, AR, and got a small [proof of principle](https://github.com/TimVanMourik/ChristmasAR) to work. Sorry about the christmas tree, I worked on this in December. But we can do this with brains as well of course! I would like to:
+1. Exchange the tree for a 3D brain reconstruction. We will probably need to downsample a FreeSurfer reconstruction to make this work.
+2. Make a custom brain marker that includes a QR code to the appropriate link.
+3. Colour the brain with an activation map. 
+4. Write scripts to automate this process. 
+The ultimate (way beyond hackathon) idea is of course to put a brain QR code on your poster and have it display your brain results in AR!
+
 
 ### **VisualQC** : easy and comprehensive quality control of neuroimaging data
 
