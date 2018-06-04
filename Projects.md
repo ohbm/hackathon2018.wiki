@@ -16,6 +16,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Spatio-temporal dynamics of brain network connectivity - Nicolas Farrugia](#stdynconn)
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
+- [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
 
 
 <a name="neuropredict" />
@@ -252,6 +253,13 @@ During the hackathon we will focus on the release of a new core engine and a new
 *Submitted by Nipypers and ReproNimers*
 
 [Niflows](https://github.com/niflows) is a re-incarnation and re-architecting of an old project: [BIPS](https://github.com/INCF/BrainImagingPipelines). We had moved workflows from BIPS to Nipype, and now we want to take them out again! Workflows are really difficult to maintain within Nipype: 1) Developers stop supporting them, 2) interfaces and underlying software dependencies change, and 3) testing workflows is rather intensive. Therefore, we are proposing a new organization [Niflows](https://github.com/niflows) within which neuroimaging workflows (not just Nipype ones) can be created, registered, maintained, and tested. During the hackathon we will discuss and hack on the principles by which workflows should be curated and dependencies managed, and hope to develop a starter-kit and a CLI manager. We would love your input (comments/criticisms) and/or your coding skills.
+
+<a name="planner" />
+
+### OHBM Abstract Planner 2.0
+*Submitted by Adam, Anisha, Dylan, Satra*
+
+The [OHBM Abstract Planner](https://ohbm-openscience.org/) was a 3 hour hack project on the last day of OHBM Brainhack 2017, that then turned into a week long update project throughout the conference, while we used it. (Anisha also complained Satra's bad CSS habits). The abstract planner is again available this year, and we hope to make a few improvements so that people can use it. One specific change will be the ability for people to save abstracts to buckets and share and load these collections. These should be save-able locally with a URL that one can share to regenerate that list of abstracts. Please provide suggestions for improvement and help us improve it.
 
 #### INSERT NEXT PROJECT HERE
 
