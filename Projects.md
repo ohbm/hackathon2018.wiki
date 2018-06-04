@@ -1,5 +1,7 @@
 ## Welcome to the Hackathon2018 wiki!
-Please submit your projects here (add below and update the project list)!
+Please submit your projects here! 
+
+Note: Please scroll to the bottom to add and then update the project list up here
 
 ## Project list:
 - [Neuropredict - Pradeep Reddy Raamana](#neuropredict)
@@ -15,7 +17,9 @@ Please submit your projects here (add below and update the project list)!
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
 
+
 <a name="neuropredict" />
+
 ### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
@@ -30,6 +34,7 @@ Ideas for contribution : [check here](https://github.com/raamana/neuropredict/bl
 Areas of interest: _deep learning_ and general machine learning (classification, cross-validation), biomarker accuracy, ROC analysis, significance testing, file formats, visualization, user experience and Python.
 
 <a name="neurohistory" />
+
 ### Neuroimaging Through The Years
 *Submitted by Tim van Mourik*
 
@@ -47,6 +52,7 @@ This famously shows the scope of different neuroimaging techniques from 1980 to 
   * Annotate the visualisation, i.e. either have the papers pop up or make them clickable
 
 <a name="porcupine" />
+
 ### Nipype/Porcupine annotation and categorisation
 *Submitted by Tim van Mourik*
 
@@ -61,6 +67,7 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
   1. Include snippets of text for some functions in order to automatically generate methods sections
 
 <a name="ar-brains" />
+
 ### Augmented Reality Brains
 *Submitted by Tim van Mourik*
 
@@ -72,6 +79,7 @@ A while ago I played with augemented reality, AR, and got a small [proof of prin
 The ultimate (way beyond hackathon) idea is of course to put a brain QR code on your poster and have it display your brain results in AR!
 
 <a name="visualqc" />
+
 ### **VisualQC** : easy and comprehensive quality control of neuroimaging data
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
@@ -84,6 +92,7 @@ Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/m
 Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), quality control, image processing (quality metrics), visualization, user experience and Python.
 
 <a name="autismca" />
+
 ### Autism Connectome Analysis 
 *Submitted by Varun Kumar* 
 
@@ -115,6 +124,7 @@ It's a great opportunity for both to come together and learn from each other.
 
 
 <a name="anomaly-schiz" />
+
 ### Title: Anomaly detection from time-series fMRI data of schizophrenia patients.
 #### Submitted by Indranath Chatterjee
 
@@ -134,6 +144,7 @@ The fMRI data of schizophrenia patients and healthy controls performing auditory
 To the best of my knowledge, till date, there is no study performed on time-series fMRI data involving schizophrenia patients for outlier detection to select activated voxels that helps in the classification task. This project will throw light on the recent research on time-series analysis of task-related fMRI data and may act as an alternative option to the standard GLM approach to convert 4-D fMRI data into a 3-D statistical parametric map volume.
 
 <a name="physioest" />
+
 ###  Model and estimate the influence of the physiological activity on BOLD signal from task fMRI
 *Submitted by Yulin Wang*
 
@@ -173,6 +184,7 @@ The crucial part for this project is step two. It would be great if neuroscienti
 
 
 <a name="arcana-bids" />
+
 ### Add BIDS repository module to Arcana
 *Submitted by Tom Close*
 
@@ -215,12 +227,14 @@ The key benefits of adding a BIDS module to Arcana would be:
 
 
 <a name="stdynconn" />
+
 ###  Spatio-temporal dynamics of brain network connectivity
 *Submitted by Nicolas Farrugia*
 
 The goal of this project is to opensource ongoing efforts to estimate and characterize various aspects of dynamic brain connectivity analysis. As a starting point, we will provide (1a) a set of functions that use scikit-learn, nilearn, bct (+numpy, scipy, nistats,...) that can be used to estimate dynamic connectivity states with a set of connectivity metrics, sliding windows and clustering algorithms, (1b) as well as decomposition methods (e.g. ICA, dictionary learning) , (2) simple methods to calculate null statistical models using bootstrapping procedures, (3) dynamic graph theory metrics, and (4) basic visualizations. We encourage interested researchers to join us in order to either help building the examples, or contribute with new methods, or test our methods on their own data.
 
 <a name="nipype2" />
+
 ### Nipype 2.0
 *Submitted by Nipypers*
 
@@ -233,6 +247,7 @@ The goal of this project is to opensource ongoing efforts to estimate and charac
 During the hackathon we will focus on the release of a new core engine and a new core API. We would love your input (comments/criticisms) and/or your coding skills.
 
 <a name="niflows" />
+
 ### Niflows
 *Submitted by Nipypers and ReproNimers*
 
@@ -240,14 +255,19 @@ During the hackathon we will focus on the release of a new core engine and a new
 
 #### INSERT NEXT PROJECT HERE
 
+<!-- # USE THIS TEMPLATE
+--- START CUT HERE ---
+
 <a name="template-mnemonic" />
+
 ### TEMPLATE-TITLE
 *Submitted by Name(s)*
 
 Add description:
 - Copy this template 
+  - Note the space prior and after the line that starts with `<a ... />`
 - Remember to add a link to this description at the top of the page. 
-- Leave this template at the bottom
-
+--- END CUT HERE ---
+-->
 
 
