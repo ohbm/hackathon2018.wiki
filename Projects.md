@@ -15,8 +15,8 @@ Please submit your projects here (add below and update the project list)!
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
 
-### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
 <a name="neuropredict" />
+### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
 ![](https://github.com/raamana/neuropredict/blob/master/docs/high_level_flow.png)
@@ -29,8 +29,8 @@ Ideas for contribution : [check here](https://github.com/raamana/neuropredict/bl
 
 Areas of interest: _deep learning_ and general machine learning (classification, cross-validation), biomarker accuracy, ROC analysis, significance testing, file formats, visualization, user experience and Python.
 
-### Neuroimaging Through The Years
 <a name="neurohistory" />
+### Neuroimaging Through The Years
 *Submitted by Tim van Mourik*
 
 Every neuroimaging student has probably come across the picture of neuroimaging methods in the spatiotemporal resolution plane, after [Sejnowski et al](https://www.nature.com/articles/nn.3839.pdf).
@@ -46,8 +46,8 @@ This famously shows the scope of different neuroimaging techniques from 1980 to 
   * Find a small set of papers that define corner points of some methods and populate the database
   * Annotate the visualisation, i.e. either have the papers pop up or make them clickable
 
-### Nipype/Porcupine annotation and categorisation
 <a name="porcupine" />
+### Nipype/Porcupine annotation and categorisation
 *Submitted by Tim van Mourik*
 
 I've written a visual programming interface to Nipype, [Porcupine](https://timvanmourik.github.io/Porcupine/). It is in part meant to make MRI analysis a lot easier for the novice user, but there is one big problem: Nipype nodes (or a)
@@ -60,8 +60,8 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
 * Stretch goals (or separate project):
   1. Include snippets of text for some functions in order to automatically generate methods sections
 
-### Augmented Reality Brains
 <a name="ar-brains" />
+### Augmented Reality Brains
 *Submitted by Tim van Mourik*
 
 A while ago I played with augemented reality, AR, and got a small [proof of principle](https://github.com/TimVanMourik/ChristmasAR) to work. Sorry about the christmas tree, I worked on this in December. But we can do this with brains as well of course! I would like to:
@@ -71,9 +71,8 @@ A while ago I played with augemented reality, AR, and got a small [proof of prin
 4. Write scripts to automate this process. 
 The ultimate (way beyond hackathon) idea is of course to put a brain QR code on your poster and have it display your brain results in AR!
 
-
-### **VisualQC** : easy and comprehensive quality control of neuroimaging data
 <a name="visualqc" />
+### **VisualQC** : easy and comprehensive quality control of neuroimaging data
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
 Description: [check here](https://github.com/raamana/visualqc/blob/master/README.rst)
@@ -84,8 +83,8 @@ Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/m
 
 Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), quality control, image processing (quality metrics), visualization, user experience and Python.
 
-### Autism Connectome Analysis 
 <a name="autismca" />
+### Autism Connectome Analysis 
 *Submitted by Varun Kumar* 
 
 #### Theoretical Motivation: 
@@ -115,8 +114,8 @@ Also, everyone can benefit a lot from programmers by learning efficient coding p
 It's a great opportunity for both to come together and learn from each other. 
 
 
-### Title: Anomaly detection from time-series fMRI data of schizophrenia patients.
 <a name="anomaly-schiz" />
+### Title: Anomaly detection from time-series fMRI data of schizophrenia patients.
 #### Submitted by Indranath Chatterjee
 
 #### Background and Purpose of the Project: 
@@ -134,8 +133,8 @@ The fMRI data of schizophrenia patients and healthy controls performing auditory
 #### Benefit to the Community: 
 To the best of my knowledge, till date, there is no study performed on time-series fMRI data involving schizophrenia patients for outlier detection to select activated voxels that helps in the classification task. This project will throw light on the recent research on time-series analysis of task-related fMRI data and may act as an alternative option to the standard GLM approach to convert 4-D fMRI data into a 3-D statistical parametric map volume.
 
-###  Model and estimate the influence of the physiological activity on BOLD signal from task fMRI
 <a name="physioest" />
+###  Model and estimate the influence of the physiological activity on BOLD signal from task fMRI
 *Submitted by Yulin Wang*
 
 #### **MOTIVATION:**
@@ -173,8 +172,8 @@ I think my project is of general interest for people who are doing fMRI studies,
 The crucial part for this project is step two. It would be great if neuroscientists who are working on the similar topics and programmers who know a lot about modeling join the current project. It's a great opportunity to sit-together and work for science! 
 
 
-### Add BIDS repository module to Arcana
 <a name="arcana-bids" />
+### Add BIDS repository module to Arcana
 *Submitted by Tom Close*
 
 #### Introduction
@@ -215,14 +214,14 @@ The key benefits of adding a BIDS module to Arcana would be:
 * Provide a means to create unified BIDS Apps/XNAT pipelines. 
 
 
-###  Spatio-temporal dynamics of brain network connectivity
 <a name="stdynconn" />
+###  Spatio-temporal dynamics of brain network connectivity
 *Submitted by Nicolas Farrugia*
 
 The goal of this project is to opensource ongoing efforts to estimate and characterize various aspects of dynamic brain connectivity analysis. As a starting point, we will provide (1a) a set of functions that use scikit-learn, nilearn, bct (+numpy, scipy, nistats,...) that can be used to estimate dynamic connectivity states with a set of connectivity metrics, sliding windows and clustering algorithms, (1b) as well as decomposition methods (e.g. ICA, dictionary learning) , (2) simple methods to calculate null statistical models using bootstrapping procedures, (3) dynamic graph theory metrics, and (4) basic visualizations. We encourage interested researchers to join us in order to either help building the examples, or contribute with new methods, or test our methods on their own data.
 
-### Nipype 2.0
 <a name="nipype2" />
+### Nipype 2.0
 *Submitted by Nipypers*
 
 [Nipype](nipy.org/nipype) has now been around for about 8 years now. Over the years we have learned of things that work well, are annoying, and are simply impossible to do. Our goal by end of summer is to release a draft of Nipype 2.0. This will involve:
@@ -233,16 +232,16 @@ The goal of this project is to opensource ongoing efforts to estimate and charac
 - even more pythonic code style for people writing workflows
 During the hackathon we will focus on the release of a new core engine and a new core API. We would love your input (comments/criticisms) and/or your coding skills.
 
-### Niflows
 <a name="niflows" />
+### Niflows
 *Submitted by Nipypers and ReproNimers*
 
 [Niflows](https://github.com/niflows) is a re-incarnation and re-architecting of an old project: [BIPS](https://github.com/INCF/BrainImagingPipelines). We had moved workflows from BIPS to Nipype, and now we want to take them out again! Workflows are really difficult to maintain within Nipype: 1) Developers stop supporting them, 2) interfaces and underlying software dependencies change, and 3) testing workflows is rather intensive. Therefore, we are proposing a new organization [Niflows](https://github.com/niflows) within which neuroimaging workflows (not just Nipype ones) can be created, registered, maintained, and tested. During the hackathon we will discuss and hack on the principles by which workflows should be curated and dependencies managed, and hope to develop a starter-kit and a CLI manager. We would love your input (comments/criticisms) and/or your coding skills.
 
 #### INSERT NEXT PROJECT HERE
 
-### TEMPLATE-TITLE
 <a name="template-mnemonic" />
+### TEMPLATE-TITLE
 *Submitted by Name(s)*
 
 Add description:
