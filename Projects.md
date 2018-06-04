@@ -1,8 +1,20 @@
 ## Welcome to the Hackathon2018 wiki!
-Please submit your projects here!
+Please submit your projects here (add below and update the project list)!
 
+## Project list:
+- [Neuropredict - Pradeep Reddy Raamana](#neuropredict)
+- [Neuroimaging Through The Years - Tim van Mourik](#neurohistory)
+- [Nipype/Porcupine annotation and categorisation - Tim van Mourik](#porcupine)
+- [Augmented Reality Brains - Tim van Mourik](#ar-brains)
+- [VisualQC - Pradeep Reddy Raamana](#visualqc)
+- [Autism Connectome Analysis - Varun Kumar](#autismca)
+- [Anomaly detection from time-series fMRI data of schizophrenia patients - Indranath Chatterjee](#anomaly-schiz)
+- [Model and estimate the influence of the physiological activity on BOLD signal from task fMRI - Yulin Wang](#physioest)
+- [Add BIDS repository module to Arcana - Tom Close](#arcana-bids)
+- [Spatio-temporal dynamics of brain network connectivity - Nicolas Farrugia](#stdynconn)
 
 ### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
+<a name="neuropredict" />
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
 ![](https://github.com/raamana/neuropredict/blob/master/docs/high_level_flow.png)
@@ -16,6 +28,7 @@ Ideas for contribution : [check here](https://github.com/raamana/neuropredict/bl
 Areas of interest: _deep learning_ and general machine learning (classification, cross-validation), biomarker accuracy, ROC analysis, significance testing, file formats, visualization, user experience and Python.
 
 ### Neuroimaging Through The Years
+<a name="neurohistory" />
 *Submitted by Tim van Mourik*
 
 Every neuroimaging student has probably come across the picture of neuroimaging methods in the spatiotemporal resolution plane, after [Sejnowski et al](https://www.nature.com/articles/nn.3839.pdf).
@@ -32,6 +45,7 @@ This famously shows the scope of different neuroimaging techniques from 1980 to 
   * Annotate the visualisation, i.e. either have the papers pop up or make them clickable
 
 ### Nipype/Porcupine annotation and categorisation
+<a name="porcupine" />
 *Submitted by Tim van Mourik*
 
 I've written a visual programming interface to Nipype, [Porcupine](https://timvanmourik.github.io/Porcupine/). It is in part meant to make MRI analysis a lot easier for the novice user, but there is one big problem: Nipype nodes (or a)
@@ -45,6 +59,7 @@ At the moment, all Nipype nodes are available, but they have the same untranspar
   1. Include snippets of text for some functions in order to automatically generate methods sections
 
 ### Augmented Reality Brains
+<a name="ar-brains" />
 *Submitted by Tim van Mourik*
 
 A while ago I played with augemented reality, AR, and got a small [proof of principle](https://github.com/TimVanMourik/ChristmasAR) to work. Sorry about the christmas tree, I worked on this in December. But we can do this with brains as well of course! I would like to:
@@ -56,7 +71,7 @@ The ultimate (way beyond hackathon) idea is of course to put a brain QR code on 
 
 
 ### **VisualQC** : easy and comprehensive quality control of neuroimaging data
-
+<a name="visualqc" />
 Submitted by [Pradeep Reddy Raamana](https://github.com/raamana)
 
 Description: [check here](https://github.com/raamana/visualqc/blob/master/README.rst)
@@ -68,6 +83,7 @@ Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/m
 Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), quality control, image processing (quality metrics), visualization, user experience and Python.
 
 ### Autism Connectome Analysis 
+<a name="autismca" />
 *Submitted by Varun Kumar* 
 
 #### Theoretical Motivation: 
@@ -98,7 +114,7 @@ It's a great opportunity for both to come together and learn from each other.
 
 
 ### Title: Anomaly detection from time-series fMRI data of schizophrenia patients.
-
+<a name="anomaly-schiz" />
 #### Submitted by Indranath Chatterjee
 
 #### Background and Purpose of the Project: 
@@ -117,7 +133,7 @@ The fMRI data of schizophrenia patients and healthy controls performing auditory
 To the best of my knowledge, till date, there is no study performed on time-series fMRI data involving schizophrenia patients for outlier detection to select activated voxels that helps in the classification task. This project will throw light on the recent research on time-series analysis of task-related fMRI data and may act as an alternative option to the standard GLM approach to convert 4-D fMRI data into a 3-D statistical parametric map volume.
 
 ###  Model and estimate the influence of the physiological activity on BOLD signal from task fMRI
-
+<a name="physioest" />
 *Submitted by Yulin Wang*
 
 #### **MOTIVATION:**
@@ -156,7 +172,7 @@ The crucial part for this project is step two. It would be great if neuroscienti
 
 
 ### Add BIDS repository module to Arcana
-
+<a name="arcana-bids" />
 *Submitted by Tom Close*
 
 #### Introduction
@@ -198,9 +214,21 @@ The key benefits of adding a BIDS module to Arcana would be:
 
 
 ###  Spatio-temporal dynamics of brain network connectivity
-
+<a name="stdynconn" />
 *Submitted by Nicolas Farrugia*
 
 The goal of this project is to opensource ongoing efforts to estimate and characterize various aspects of dynamic brain connectivity analysis. As a starting point, we will provide (1a) a set of functions that use scikit-learn, nilearn, bct (+numpy, scipy, nistats,...) that can be used to estimate dynamic connectivity states with a set of connectivity metrics, sliding windows and clustering algorithms, (1b) as well as decomposition methods (e.g. ICA, dictionary learning) , (2) simple methods to calculate null statistical models using bootstrapping procedures, (3) dynamic graph theory metrics, and (4) basic visualizations. We encourage interested researchers to join us in order to either help building the examples, or contribute with new methods, or test our methods on their own data.
+
+#### INSERT NEXT PROJECT HERE
+
+### TEMPLATE-TITLE
+<a name="template-mnemonic" />
+*Submitted by Name(s)*
+
+Add description:
+- Copy this template 
+- Remember to add a link to this description at the top of the page. 
+- Leave this template at the bottom
+
 
 
