@@ -12,6 +12,8 @@ Please submit your projects here (add below and update the project list)!
 - [Model and estimate the influence of the physiological activity on BOLD signal from task fMRI - Yulin Wang](#physioest)
 - [Add BIDS repository module to Arcana - Tom Close](#arcana-bids)
 - [Spatio-temporal dynamics of brain network connectivity - Nicolas Farrugia](#stdynconn)
+- [Nipype 2.0 - Nipypers](#nipype2)
+- [Niflows - Nipypers and ReproNimers](#niflows)
 
 ### **neuropredict** : easy and comprehensive assessment of biomarker accuracy
 <a name="neuropredict" />
@@ -218,6 +220,24 @@ The key benefits of adding a BIDS module to Arcana would be:
 *Submitted by Nicolas Farrugia*
 
 The goal of this project is to opensource ongoing efforts to estimate and characterize various aspects of dynamic brain connectivity analysis. As a starting point, we will provide (1a) a set of functions that use scikit-learn, nilearn, bct (+numpy, scipy, nistats,...) that can be used to estimate dynamic connectivity states with a set of connectivity metrics, sliding windows and clustering algorithms, (1b) as well as decomposition methods (e.g. ICA, dictionary learning) , (2) simple methods to calculate null statistical models using bootstrapping procedures, (3) dynamic graph theory metrics, and (4) basic visualizations. We encourage interested researchers to join us in order to either help building the examples, or contribute with new methods, or test our methods on their own data.
+
+### Nipype 2.0
+<a name="nipype2" />
+*Submitted by Nipypers*
+
+[Nipype](nipy.org/nipype) has now been around for about 8 years now. Over the years we have learned of things that work well, are annoying, and are simply impossible to do. Our goal by end of summer is to release a draft of Nipype 2.0. This will involve:
+- a refactoring of Nipype into separate modular projects (interfaces, engine, workflows)
+- a fresh api for each component (with automatic updating of previous code when possible)
+- integration with [niflows](#niflows) - see next project
+- built in support for standards (BIDS, NIDM, CWL, Boutiques, etc.,.)
+- even more pythonic code style for people writing workflows
+During the hackathon we will focus on the release of a new core engine and a new core API. We would love your input (comments/criticisms) and/or your coding skills.
+
+### Niflows
+<a name="niflows" />
+*Submitted by Nipypers and ReproNimers*
+
+[Niflows](https://github.com/niflows) is a re-incarnation and re-architecting of an old project: [BIPS](https://github.com/INCF/BrainImagingPipelines). We had moved workflows from BIPS to Nipype, and now we want to take them out again! Workflows are really difficult to maintain within Nipype: 1) Developers stop supporting them, 2) interfaces and underlying software dependencies change, and 3) testing workflows is rather intensive. Therefore, we are proposing a new organization [Niflows](https://github.com/niflows) within which neuroimaging workflows (not just Nipype ones) can be created, registered, maintained, and tested. During the hackathon we will discuss and hack on the principles by which workflows should be curated and dependencies managed, and hope to develop a starter-kit and a CLI manager. We would love your input (comments/criticisms) and/or your coding skills.
 
 #### INSERT NEXT PROJECT HERE
 
