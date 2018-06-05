@@ -17,7 +17,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
 - [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
-- [PyNets - Derek](#PyNets)
+- [PyNetsBETA - Derek](#PyNets)
 
 
 <a name="neuropredict" />
@@ -264,7 +264,7 @@ The [OHBM Abstract Planner](https://ohbm-openscience.org/) was a 3 hour hack pro
 
 <a name="PyNets" />
 
-### PyNets 0.6
+### PyNets 0.6 BETA
 *Submitted by Derek P.*
 
 [PyNets](https://github.com/dpisner453/PyNets) PyNets is a tool for performing fully-reproducible network analysis of rsfMRI and diffusion MRI.
