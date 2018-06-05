@@ -277,6 +277,21 @@ Projects:
 * Develop library of multilayer network statistics.
 * Collab
 
+<a name="CBIGprep" />
+
+### CBIG fMRI preprocessing pipeline: compatibility with BIDS format
+*Submitted by [CBIG group](https://yeolab.weebly.com/)*
+
+BIDS (Brain Imaging Data Structure) format provides a standard way for neuroimaging investigators to share their data and gains a increasing number of users. Our group is maintaining a [fMRI preprocessing pipeline](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/preprocessing/CBIG_fMRI_Preproc2016) that allows flexible preprocessing order. However, currently this pipeline is not very compatible with BIDS format. During OHBM hackathon, we would like to modify CBIG preprocessing pipeline so that it can automatically handle input data in BIDS format, and also reorganize input data into BIDS format if they are not.
+
+The steps to achieve this goal:
+- Understand the folder structure of BIDS format;
+- Identify what are the files needed for CBIG preprocessing pipeline and how to locate them in BIDS format;
+- Write scripts to grab the needed files and pass to current preprocessing scripts;
+- Test on some data in BIDS format;
+- Re-run some GSP subjects to make sure original functionality is not affected.
+
+
 #### INSERT NEXT PROJECT HERE
 
 <!-- # USE THIS TEMPLATE
