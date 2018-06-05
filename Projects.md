@@ -264,7 +264,7 @@ The [OHBM Abstract Planner](https://ohbm-openscience.org/) was a 3 hour hack pro
 
 <a name="PyNets" />
 
-### PyNets 0.6 - beta
+### PyNets 0.6
 *Submitted by Derek P.*
 
 [PyNets](https://github.com/dpisner453/PyNets) PyNets is a tool for performing fully-reproducible network analysis of rsfMRI and diffusion MRI.
