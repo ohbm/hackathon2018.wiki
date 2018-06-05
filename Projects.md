@@ -290,7 +290,7 @@ The steps to achieve this goal:
 - Identify what are the files needed for CBIG preprocessing pipeline and how to locate them in BIDS format;
 - Write scripts to grab the needed files and pass to current preprocessing scripts;
 - Test on some data in BIDS format;
-- Re-run some GSP subjects to make sure original functionality is not affected.
+- Re-run some GSP (Brain Genomics Superstruct Project) subjects to make sure original functionality is not affected.
 
 
 #### INSERT NEXT PROJECT HERE
