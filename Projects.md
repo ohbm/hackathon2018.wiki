@@ -17,7 +17,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
 - [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
-- [PyNetsBETA - Derek](#PyNets)
+- [PyNets 0.6 BETA - Derek](#PyNets)
 
 
 <a name="neuropredict" />
