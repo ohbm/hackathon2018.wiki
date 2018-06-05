@@ -292,6 +292,7 @@ The steps to achieve this goal:
 - Test on some data in BIDS format;
 - Re-run some GSP (Brain Genomics Superstruct Project) subjects to make sure original functionality is not affected.
 
+This upgrade will benefit people who are using (or plan to use) CBIG fMRI preprocessing code.
 
 #### INSERT NEXT PROJECT HERE
 
