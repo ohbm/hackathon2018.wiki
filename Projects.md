@@ -17,6 +17,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Nipype 2.0 - Nipypers](#nipype2)
 - [Niflows - Nipypers and ReproNimers](#niflows)
 - [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
+- [PyNetsBETA - Derek] (#PyNets)
 
 
 <a name="neuropredict" />
@@ -260,6 +261,21 @@ During the hackathon we will focus on the release of a new core engine and a new
 *Submitted by Adam, Anisha, Dylan, Satra*
 
 The [OHBM Abstract Planner](https://ohbm-openscience.org/) was a 3 hour hack project on the last day of OHBM Brainhack 2017, that then turned into a week long update project throughout the conference, while we used it. (Anisha also complained Satra's bad CSS habits). The abstract planner is again available this year, and we hope to make a few improvements so that people can use it. One specific change will be the ability for people to save abstracts to buckets and share and load these collections. These should be save-able locally with a URL that one can share to regenerate that list of abstracts. Please provide suggestions for improvement and help us improve it.
+
+<a name="PyNets" />
+
+### PyNets 0.6 - beta
+*Submitted by Derek P.*
+
+[PyNets](https://github.com/dpisner453/PyNets) PyNets is a tool for performing fully-reproducible network analysis of rsfMRI and diffusion MRI.
+
+Projects:
+-More efficient parallelization for HPC. 
+-Integration of additional tracking algorithms other than probtrackx. Dipy library interface? NDMG?
+-Build graph QC module; reliability indices? 
+-Clock function nodes, more extensive fuzz testing.
+-Develop library of multilayer network statistics.
+-Collab
 
 #### INSERT NEXT PROJECT HERE
 
