@@ -18,6 +18,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Niflows - Nipypers and ReproNimers](#niflows)
 - [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
 - [PyNets 0.6 BETA - Derek](#PyNets)
+- [CBIG fMRI preprocessing pipeline: compatibility with BIDS format - CBIG group](#CBIGprep)
 
 
 <a name="neuropredict" />
