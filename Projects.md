@@ -193,7 +193,7 @@ The crucial part for this project is step two. It would be great if neuroscienti
 
 #### Introduction
 
-I have been developing an architecture for the analysis of large-scale, multi-modal/contrast studies called [Arcana (Architecture for Repository-Centric ANAlysis)](https://github.com/monashbiomedicalimaging/arcana). Arcana builds on Nipype to encapsulate experimental data and associated analysis methods within _Study_ classes.
+I have been developing a framework for the analysis of large-scale, multi-modal/contrast studies called [Arcana (Abstraction of Repository-Centric ANAlysis)](https://github.com/monashbiomedicalimaging/arcana). Arcana builds on Nipype to encapsulate experimental data and associated analysis methods within _Study_ classes.
 
 <div align="center"><img src="https://files.aievolution.com/hbm1801/abstracts/abs_1676/workflow_diagram.png" width="600" height="600"></div>
 
@@ -204,7 +204,7 @@ _Study_ classes specify:
 * Free parameters of the pipelines
 * Switches to select between comparable pipelines (e.g. segmentation in FSL, ANTs, SPM, etc...)
 
-Placing workflows for neuroimaging analysis within such an architecture helps to reduce code duplication, by avoiding the reimplementation of segments that are common to many analysis workflows (e.g. brain extraction), while allowing for specialisation for different MR contrasts through class inheritance. _Study_ classes for multi-modal/contrast experiments can be constructed by the combination of simpler classes into _MultiStudy_ classes, making it feasible to implement complete workflows for complex multi-contrast experiments.
+Placing workflows for neuroimaging analysis within the Arcana framework should help to reduce code duplication, by avoiding the reimplementation of segments that are common to many analysis workflows (e.g. brain extraction), while allowing for specialisation for different MR contrasts through class inheritance. _Study_ classes for multi-modal/contrast experiments can be constructed by the combination of simpler classes into _MultiStudy_ classes, making it feasible to implement complete workflows for complex multi-contrast experiments.
 
 Arcana also abstracts away many of the menial tasks involved with creating workflows such as repository access, data format conversion, session iteration, management of previously computed products, and the storage of provenance (under development).
 
