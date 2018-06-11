@@ -19,6 +19,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [OHBM Abstract Planner 2.0 - Adam, Anisha, Dylan, Satra](#planner)
 - [PyNets 0.6 BETA - Derek](#PyNets)
 - [CBIG fMRI preprocessing pipeline: compatibility with BIDS format - CBIG group](#CBIGprep)
+- [Improved surface/volume map translation for NeuroVault - CBIG group](#NeuroVaultRF)
 
 
 <a name="neuropredict" />
