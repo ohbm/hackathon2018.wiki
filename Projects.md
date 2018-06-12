@@ -20,7 +20,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [PyNets 0.6 BETA - Derek](#PyNets)
 - [CBIG fMRI preprocessing pipeline: compatibility with BIDS format - CBIG group](#CBIGprep)
 - [Improved surface/volume map translation for NeuroVault - CBIG group](#NeuroVaultRF)
-
+- [BIDS-Orthanc integration - Chris Phillips](#BIDSOrthanc)
 
 <a name="neuropredict" />
 
@@ -311,7 +311,28 @@ The steps to achieve this goal:
 
 This will benefit people who are using NeuroVault.
 
+<a name="BIDSOrthanc" />
+
+### BIDS-Orthanc integration.
+*Submitted by [Christophe Phillips](https://github.com/ChristophePhillips)*
+
+#### Introduction:
+[Orthanc](https://www.orthanc-server.com ) is a **professional open-source lightweight DICOM server**. Basically it can turn any computer running Windows, Linux or OS X into a DICOM store (in other words, a mini-PACS system). Its architecture is lightweight and standalone, meaning that no complex database administration is required, nor the installation of third-party dependencies.
+
+It is designed to improve the DICOM flows and to support research about the automated analysis of medical images. Quite uniquely Orthanc provides a **RESTful API**, such that it is possible to drive Orthanc from any computer language. It also features a plugin mechanism to add new modules that extends the core capabilities of its REST API. A Web viewer, a PostgreSQL database back-end, and a reference implementation of DICOMweb are currently freely available as plugins.
+
+#### Summary:
+
+So on the one hand, Orthanc is the best tool around to manage the flow of images originating from a MRI scanner but is designed to work with DICOM data. On the other hand, we researchers usually work with NIfTI images, ideally organised according to BIDS.
+It would be so cool and convenient to visually or automatically check your data online on the Orthanc server, then with a click (or 2...) import them in the right format on whatever machine you use to process the images.
+
+#### Aim:
+The project would consist in building an interface allowing the extraction of data, from a single subject of series of them, from an Orthanc server and convert these on the fly into BIDS-compliant NIfTI data. This would provide some form of GUI to easily integrate in a BIDS dataset data picked up from your lab-server or any other computer managing MR data with Orthanc.
+The solution could be built around existing tools such as [Dcm2Bids](https://github.com/cbedetti/Dcm2Bids).
+
+
 #### INSERT NEXT PROJECT HERE
+
 
 <!-- # USE THIS TEMPLATE
 --- START CUT HERE ---
