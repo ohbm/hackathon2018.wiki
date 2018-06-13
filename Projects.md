@@ -21,6 +21,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [CBIG fMRI preprocessing pipeline: compatibility with BIDS format - CBIG group](#CBIGprep)
 - [Improved surface/volume map translation for NeuroVault - CBIG group](#NeuroVaultRF)
 - [BIDS-Orthanc integration - Chris Phillips](#BIDSOrthanc)
+- [Visualising network dynamics interactively on brain network - Ying-Qiu Zheng](#network-dynamics)
 
 <a name="neuropredict" />
 
@@ -330,6 +331,19 @@ It would be so cool and convenient to visually or automatically check your data 
 The project would consist in building an interface allowing the extraction of data, from a single subject of series of them, from an Orthanc server and convert these on the fly into BIDS-compliant NIfTI data. This would provide some form of GUI to easily integrate in a BIDS dataset data picked up from your lab-server or any other computer managing MR data with Orthanc.
 The solution could be built around existing tools such as [Dcm2Bids](https://github.com/cbedetti/Dcm2Bids).
 
+<a name="network-dynamics" />
+
+### Visualising network dynamics interactively on brain network
+*Submitted by Ying-Qiu Zheng*
+
+#### Motivation:
+Network models have become one of the most popular areas in neuroscience in recent decades. Revealed as powerful tools to assess regional vulnerability, network longevity and resilience, communication efficiency and biological cost, etc., they have found wide applications in studies including the pathology underlying neurological disorders, brain wiring principle, and functional configurations. However, although comprehensive visualisation (e.g. [Gephi](https://gephi.org)) and analysis tools (e.g. [BCT](https://sites.google.com/site/bctnet/Home), [igraph](http://igraph.org)) do exist, interactive platforms for network dynamics visualisation specially suited to brain network are yet to be more extensively explored. Inspired by Echarts’ visualisation of airline/train routing ([demo](http://echarts.baidu.com/examples/editor.html?c=lines3d-flights&gl=1)), we propose an analogous interactive framework that allows for real-time visualisation of dynamics on brain network/sphere interactively in which the brain coordinates serve as geographic information. Users can customise their triggering events, if there is any, updating rules and colouring scheme specifically. Such tools would help reveal more straightforwardly the trajectories of network dynamics as well as the roles of individual nodes and edges.
+
+#### Goals:
+1. Wrap up classic network models, including linear threshold models and outing/navigation/spread models, as default
+2. Read user input of triggering events, updating rules of nodes and edges and project the corresponding events onto a 3D brain
+3. Preset several colouring themes
+
 
 #### INSERT NEXT PROJECT HERE
 
@@ -348,5 +362,4 @@ Add description:
 - Remember to add a link to this description at the top of the page. 
 --- END CUT HERE ---
 -->
-
 
