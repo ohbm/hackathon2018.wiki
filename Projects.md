@@ -26,6 +26,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
 - [pybids](#pybids)
 - [NIDM Results Exporters](#NIDMResults)
+- [Lesion Segmentation Challenge - WIN PRIZE!](#Lesion Segmentation Challenge)
 
 <a name="neuropredict" />
 
