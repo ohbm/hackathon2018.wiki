@@ -27,7 +27,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [pybids](#pybids)
 - [NIDM Results Exporters](#nidmresults)
 - [Participatory Science & 🧠🧠🧠](#participatoryscience)
-- [Lesion Segmentation Challenge - WIN PRIZE!](#lesions)
+- [Lesion Segmentation Challenge - WIN PRIZE! - Lei Liew & Cameron Craddock](#lesions)
 - [Open tools for MEEG](#openMEEGtools)
 
 
