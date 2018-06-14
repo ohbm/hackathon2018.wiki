@@ -8,5 +8,5 @@ of replicable associations. Moreover, for such kind of studies, the measurement 
 is often taken at a single time point, therefore, not allowing the disease progression to be taken
 into consideration. In longitudinal settings, we analysed a DTI and Single Nucleotide Polymorphisms
 (SNPs) datasets obtained from Alzheimer’s Disease Neuroimaging Initiative (ADNI).
-![](https://imgur.com/scU8DyX)
-The main researcher of this project is Samar Elsheikh http://www.cbio.uct.ac.za/
+
+![](https://i.imgur.com/scU8DyX.png)The main researcher of this project is Samar Elsheikh http://www.cbio.uct.ac.za/
