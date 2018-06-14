@@ -25,6 +25,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Asymmetric CSD in Dipy! - Daniel Moyer](#ACSD)
 - [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
 - [pybids](#pybids)
+- [NIDM Results Exporters](#NIDMResults)
 
 <a name="neuropredict" />
 
