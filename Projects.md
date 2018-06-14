@@ -29,6 +29,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Participatory Science & 🧠🧠🧠](#participatoryscience)
 - [Lesion Segmentation Challenge - WIN PRIZE! - Lei Liew & Cameron Craddock](#lesions)
 - [Open tools for MEEG](#openMEEGtools)
+- [Genome-Wide Association Study of Brain Connectivity Changes for Alzheimer’s Disease](#gwas)
 
 
 <a name="neuropredict" />
@@ -351,6 +352,8 @@ Network models have become one of the most popular areas in neuroscience in rece
 2. Read user input of triggering events, updating rules of nodes and edges and project the corresponding events onto a 3D brain
 3. Preset several colouring themes
 
+
+<a name="gwas" />
 ### Genome-Wide Association Study of Brain Connectivity Changes for Alzheimer’s Disease
 *Submitted by Samar S. M. Elsheikh*
 
