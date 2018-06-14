@@ -367,4 +367,4 @@ We are working on a platform for rapid and flexible fMRI analysis, enabling rese
 
 The primary goal is to launch an alpha version of Neuroscout, so that a new user could design and launch and analysis. This will require lots of testing, documentation, and bug fixing. If you'd like to give it a spin, let me know.
 
-https://github.com/PsychoinformaticsLab/neuroscout
+https://github.com/PsychoinformaticsLab/neuroscout (see help wanted issues)
