@@ -387,7 +387,7 @@ Get the best dice coefficient (with minimum above 0.6) and get a VERY COOL EXCIT
 Focus is on on COLLABORATION, not COMPETITION! Yay!
 
 ### Participatory Science & 🧠🧠🧠
-*Submitted by [Bastian Greshake Tzovaras](https://github.com/ohbm/)*
+*Submitted by [Bastian Greshake Tzovaras](https://github.com/gedankenstuecke/)*
 
 [*Open Humans*](https://www.openhumans.org/) is a participatory science project that puts the individual in the center of the research process. People can share their genomes, activity tracking data, GPS tracks and social media data to power innovative research that's driven by the participants and [use their data right in Jupyter Notebooks](https://juno-exploratory.herokuapp.com/) thanks to a bespoke JupyterHub installation. 
 
