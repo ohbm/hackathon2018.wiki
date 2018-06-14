@@ -379,6 +379,7 @@ https://github.com/PsychoinformaticsLab/neuroscout (see help wanted issues)
 ### NIDMResults
 [NIDM](http://nidm.nidash.org) is a Semantic Web standard for representing all aspects of a neuroimaging experiment.  NIDM Results specifically covers the output of statistical analyses, task fMRI specifically, and facilitates the upload of results to the NeuroVault.  There are currently exporters for NDIM Results from SPM and FSL, but more are needed.  The purpose of this project is to build more exporters, specifically for AFNI and [BROCCOLI](https://github.com/wanderine/BROCCOLI).  
 
+<a name="Lesion Segmentation Challenge" />
 ### Lesion Segmentation Challenge
 Use this dataset: http://fcon_1000.projects.nitrc.org/indi/retro/atlas.html
 Descriptors of data: https://www.nature.com/articles/sdata201811
