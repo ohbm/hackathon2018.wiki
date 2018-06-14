@@ -270,15 +270,14 @@ The [OHBM Abstract Planner](https://ohbm-openscience.org/) was a 3 hour hack pro
 ### PyNets 0.6 BETA
 *Submitted by Derek P.*
 
-[PyNets](https://github.com/dpisner453/PyNets) PyNets is a tool for performing fully-reproducible network analysis of rsfMRI and diffusion MRI.
+[PyNets](https://github.com/dpisner453/PyNets) PyNets is a tool for performing fully-reproducible network analysis of functional MRI (fMRI) and diffusion MRI (dMRI).
 
 Projects:
-* More efficient parallelization for HPC. 
 * Integration of additional tracking algorithms other than probtrackx. Dipy library interface? NDMG?
 * Build graph QC module; reliability indices? 
-* Clock function nodes, more extensive fuzz testing.
 * Develop library of multilayer network statistics.
 * Collab
+* Write documentation
 
 <a name="CBIGprep" />
 
