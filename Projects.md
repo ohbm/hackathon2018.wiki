@@ -25,7 +25,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Asymmetric CSD in Dipy! - Daniel Moyer](#ACSD)
 - [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
 - [pybids](#pybids)
-- [NIDM Results Exporters](#NIDMResults)
+- [NIDM Results Exporters](#nidmresults)
 - [Participatory Science & 🧠🧠🧠](#participatoryscience)
 
 <a name="neuropredict" />
@@ -387,7 +387,7 @@ Get the best dice coefficient (with minimum above 0.6) and get a VERY COOL EXCIT
 Focus is on on COLLABORATION, not COMPETITION! Yay!
 
 ### Participatory Science & 🧠🧠🧠
-*Submitted by [Bastian Greshake Tzovaras](https://github.com/gedankenstuecke/)*
+*Submitted by [Bastian Greshake Tzovaras](https://github.com/ohbm/)*
 
 [*Open Humans*](https://www.openhumans.org/) is a participatory science project that puts the individual in the center of the research process. People can share their genomes, activity tracking data, GPS tracks and social media data to power innovative research that's driven by the participants and [use their data right in Jupyter Notebooks](https://juno-exploratory.herokuapp.com/) thanks to a bespoke JupyterHub installation. 
 
