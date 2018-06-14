@@ -385,7 +385,7 @@ https://github.com/PsychoinformaticsLab/neuroscout (see help wanted issues)
 <a name="lesions" />
 
 ### Lesion Segmentation Challenge - Win Prize!
-*Submitted by Lei Liew*
+*Submitted by Lei Liew, Presented Beautifully by the Illustrious Spokesperson Cameron Craddock*
 
 Use this dataset: [*http://fcon_1000.projects.nitrc.org/indi/retro/atlas.html*](http://fcon_1000.projects.nitrc.org/indi/retro/atlas.html)
 Descriptors of data: [*https://www.nature.com/articles/sdata201811*](https://www.nature.com/articles/sdata201811)
