@@ -23,6 +23,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [BIDS-Orthanc integration - Chris Phillips](#BIDSOrthanc)
 - [Visualising network dynamics interactively on brain network - Ying-Qiu Zheng](#network-dynamics)
 - [Asymmetric CSD in Dipy! - Daniel Moyer](#ACSD)
+- [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
 
 <a name="neuropredict" />
 
