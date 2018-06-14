@@ -24,6 +24,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Visualising network dynamics interactively on brain network - Ying-Qiu Zheng](#network-dynamics)
 - [Asymmetric CSD in Dipy! - Daniel Moyer](#ACSD)
 - [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
+- [pybids](#pybids)
 
 <a name="neuropredict" />
 
@@ -368,3 +369,7 @@ We are working on a platform for rapid and flexible fMRI analysis, enabling rese
 The primary goal is to launch an alpha version of Neuroscout, so that a new user could design and launch and analysis. This will require lots of testing, documentation, and bug fixing. If you'd like to give it a spin, let me know.
 
 https://github.com/PsychoinformaticsLab/neuroscout (see help wanted issues)
+
+
+### pybids
+[PyBIDS](https://github.com/INCF/pybids/issues) is a Python library that makes it easier to access and manipulate BIDS (Brain Imaging Data Structure) datasets. It currently includes tools for querying BIDS datasets, extracting variables, specifying fMRI analysis models (via BIDS-Model), auto-generating partial methods sections, and more. There are lots of [opportunities to contribute](https://github.com/INCF/pybids/issues), including a number of issues that are suitable for beginners (writing documentation, creating better examples, etc.). If you want to help BIDSify the neuroimaging world, come hack with us!
