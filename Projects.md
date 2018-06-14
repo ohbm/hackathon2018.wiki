@@ -26,7 +26,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Neuroscout - Alejandro de la Vega & Tal Yarkoni](#neuroscout)
 - [pybids](#pybids)
 - [NIDM Results Exporters](#NIDMResults)
-- [Lesion Segmentation Challenge - WIN PRIZE!](#Lesion Segmentation Challenge)
+- [Participatory Science & 🧠🧠🧠](#participatoryscience)
 
 <a name="neuropredict" />
 
@@ -377,7 +377,7 @@ https://github.com/PsychoinformaticsLab/neuroscout (see help wanted issues)
 [PyBIDS](https://github.com/INCF/pybids/issues) is a Python library that makes it easier to access and manipulate BIDS (Brain Imaging Data Structure) datasets. It currently includes tools for querying BIDS datasets, extracting variables, specifying fMRI analysis models (via BIDS-Model), auto-generating partial methods sections, and more. There are lots of [opportunities to contribute](https://github.com/INCF/pybids/issues), including a number of issues that are suitable for beginners (writing documentation, creating better examples, etc.). If you want to help BIDSify the neuroimaging world, come hack with us!
 
 ### NIDMResults
-[NIDM](http://nidm.nidash.org) is a Semantic Web standard for representing all aspects of a neuroimaging experiment.  NIDM Results specifically covers the output of statistical analyses, task fMRI specifically, and facilitates the upload of results to the NeuroVault.  There are currently exporters for NDIM Results from SPM and FSL, but more are needed.  The purpose of this project is to build more exporters, specifically for [AFNI](https://afni.nimh.nih.gov/) and [BROCCOLI](https://github.com/wanderine/BROCCOLI).  
+[NIDM](http://nidm.nidash.org) is a Semantic Web standard for representing all aspects of a neuroimaging experiment.  NIDM Results specifically covers the output of statistical analyses, task fMRI specifically, and facilitates the upload of results to the NeuroVault.  There are currently exporters for NDIM Results from SPM and FSL, but more are needed.  The purpose of this project is to build more exporters, specifically for AFNI and [BROCCOLI](https://github.com/wanderine/BROCCOLI).  
 
 ### Lesion Segmentation Challenge
 Use this dataset: http://fcon_1000.projects.nitrc.org/indi/retro/atlas.html
@@ -385,3 +385,11 @@ Descriptors of data: https://www.nature.com/articles/sdata201811
 Develop cool really good machine learning algorithms for lesion segmentation!
 Get the best dice coefficient (with minimum above 0.6) and get a VERY COOL EXCITING PRIZE!
 Focus is on on COLLABORATION, not COMPETITION! Yay!
+
+### Participatory Science & 🧠🧠🧠
+*Submitted by [Bastian Greshake Tzovaras](https://github.com/ohbm/)*
+
+[*Open Humans*](https://www.openhumans.org/) is a participatory science project that puts the individual in the center of the research process. People can share their genomes, activity tracking data, GPS tracks and social media data to power innovative research that's driven by the participants and [use their data right in Jupyter Notebooks](https://juno-exploratory.herokuapp.com/) thanks to a bespoke JupyterHub installation. 
+
+How can we tie up existing open neuro imaging databases into this eco system and start doing participatory science with 🧠🧠🧠?
+<a name="participatoryscience" />
