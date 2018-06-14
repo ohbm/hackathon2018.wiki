@@ -359,8 +359,7 @@ Recently some authors (not me!) created this awesome asymmetric local model for 
 
 <a name="neuroscout" />
 
-### Neuroscout: a cloud-based platform for flexible re-analysis of
- fMRI (naturalistic) datasets
+### Neuroscout: a cloud-based platform for flexible re-analysis of fMRI (naturalistic) datasets
 
 *Submitted by Alejandro de la Vega*
 
