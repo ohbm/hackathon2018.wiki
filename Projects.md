@@ -344,22 +344,7 @@ Network models have become one of the most popular areas in neuroscience in rece
 2. Read user input of triggering events, updating rules of nodes and edges and project the corresponding events onto a 3D brain
 3. Preset several colouring themes
 
+### Genome-Wide Association Study of Brain Connectivity Changes for Alzheimer’s Disease
+*Submitted by Samar S. M. Elsheikh*
 
-#### INSERT NEXT PROJECT HERE
-
-
-<!-- # USE THIS TEMPLATE
---- START CUT HERE ---
-
-<a name="template-mnemonic" />
-
-### TEMPLATE-TITLE
-*Submitted by Name(s)*
-
-Add description:
-- Copy this template 
-  - Note the space prior and after the line that starts with `<a ... />`
-- Remember to add a link to this description at the top of the page. 
---- END CUT HERE ---
--->
-
+Variations in the human genome have been found in the literature to be an essential factor that affects the susceptibility of Alzheimer’s disease (AD). Genome-wide association studies (GWAS) have identified genetic loci that significantly contribute to the risk of AD. The availability of the genetic data, coupled with brain images technologies leaving rooms for more opportunities and allows further study designs. Although methods have been proposed towards integrating imaging and genetic information, the statistical power remains a primary challenge preventing the production of replicable associations. Moreover, for such kind of studies, the measurement of disease is often taken at a single time point, therefore, not allowing the disease progression to be taken into consideration. In longitudinal settings, we analysed a DTI and Single Nucleotide Polymorphisms (SNPs) datasets obtained from Alzheimer’s Disease Neuroimaging Initiative (ADNI). 
