@@ -356,3 +356,16 @@ Variations in the human genome have been found in the literature to be an essent
 *Submitted by Daniel Moyer*
 
 Recently some authors (not me!) created this awesome asymmetric local model for diffusion: [paper (paywalled)](https://www.sciencedirect.com/science/article/pii/S1053811917305219). Unfortunately, they haven't released code, and even if they do...it won't fit into our current dipy pipelines. If people are interested, we can try and implement it. It doesn't look too hard, so if there's interest, let's get into it!
+
+<a name="neuroscout" />
+
+### Neuroscout: a cloud-based platform for flexible re-analysis of
+ fMRI (naturalistic) datasets
+
+*Submitted by Alejandro de la Vega*
+
+We are working on a platform for rapid and flexible fMRI analysis, enabling researchers to test novel hypotheses by harnessing state-of-the-art feature extraction tools. We focus particular attention on experiments using intrinsically high-dimensional naturalistic stimuli, such as movies. 
+
+The primary goal is to launch an alpha version of Neuroscout, so that a new user could design and launch and analysis. This will require lots of testing, documentation, and bug fixing. If you'd like to give it a spin, let me know.
+
+https://github.com/PsychoinformaticsLab/neuroscout
