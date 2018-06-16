@@ -30,6 +30,7 @@ Note: Please scroll to the bottom to add and then update the project list up her
 - [Lesion Segmentation Challenge - WIN PRIZE! - Lei Liew & Cameron Craddock](#lesions)
 - [Open tools for MEEG](#openMEEGtools)
 - [Genome-Wide Association Study of Brain Connectivity Changes for Alzheimer’s Disease](#gwas)
+- [5-Steps to More Reproducible Neuroimaging](#5-steps)
 
 
 <a name="neuropredict" />
@@ -415,3 +416,8 @@ Ultimately, we could work towards proposing this as an additional workshop  for 
 Find out what we're working on on the project's [repo](https://github.com/aath0/MEEGTools)!
 
 <a name="openMEEGtools" />
+
+<a name="5-steps" />
+
+### **5-Steps to More Reproducible Neuroimaging** : Developing a simple set of documents to help the community identify the little things they can do to improve their reproducibility, one step at a time...
+Submitted by [ReproNim](http://repronim.org)
