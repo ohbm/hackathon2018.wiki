@@ -356,7 +356,8 @@ Network models have become one of the most popular areas in neuroscience in rece
 
 <a name="gwas" />
 
-#### Genome-Wide Association Study of Brain Connectivity Changes for Alzheimer’s Disease
+#### Genome-Wide Association Study Approach for Predicting Brain Disorders
+
 *Submitted by Samar S. M. Elsheikh*
 
 Genetic variations affect the susceptibility of complex diseases including brain disorders. The availability of both genetic patient's information and brain images provides the researcher with more opportunities to propose models and pipelines that allows integrating imaging and genetic information. However, researchers have to deal with many issues in this context:
