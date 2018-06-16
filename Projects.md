@@ -419,5 +419,7 @@ Find out what we're working on on the project's [repo](https://github.com/aath0/
 
 <a name="5-steps" />
 
-### **5-Steps to More Reproducible Neuroimaging** : Developing a simple set of documents to help the community identify the little things they can do to improve their reproducibility, one step at a time...
-Submitted by [ReproNim](http://repronim.org)
+### **5-Steps to More Reproducible Neuroimaging** 
+*Submitted by [ReproNim](http://repronim.org)*
+
+Developing a simple set of documents to help the community identify the little things they can do to improve their reproducibility, one step at a time... See [here](https://docs.google.com/document/d/1HL_eXrAV8fI2eZ0wGsvGXPv3fthWL5i83xMMm7dp4C0/edit#heading=h.vy2pasetio0b)
